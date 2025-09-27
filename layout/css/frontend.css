@@ -1,0 +1,418 @@
+/* 🎨 لوحة ألوان */
+:root {
+  --primary: #2c3e50;   /* أزرق داكن */
+  --secondary: #34495e; /* أزرق رمادي */
+  --accent: #1abc9c;    /* أخضر فيروزي */
+  --danger: #e74c3c;    /* أحمر أنيق */
+  --warning: #f39c12;   /* برتقالي */
+  --info: #3498db;      /* أزرق فاتح */
+  --light: #ecf0f1;     /* رمادي فاتح */
+  --dark: #2c3e50;      /* رمادي داكن */
+}
+/* Start Upper Bar */
+.upper-bar {
+    background-color: #f8f9fa;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.95rem;
+}
+
+.user-menu {
+    text-decoration: none;
+    color: #343a40;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.user-menu:hover {
+    color: #1abc9c;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 8px;
+    object-fit: cover;
+    border: 2px solid #ddd;
+}
+
+.username {
+    font-weight: 600;
+    margin-right: 3px;
+}
+
+.dropdown-menu {
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    font-size: 0.9rem;
+}
+
+.dropdown-item i {
+    color: #1abc9c;
+}
+/* End Upper Bar */
+
+/* Start Header */
+.card-header.bg-success {
+    background-color: #28a745 !important;
+}
+.card-header.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+}
+/* End Header */
+/* 🧭 النافبار */
+.navbar {
+  border-radius: 0;
+  margin-bottom: 0;
+  background-color: var(--primary) !important;
+}
+
+.navbar-brand {
+  font-size: 1.1em;
+  color: #fff !important;
+}
+
+.navbar-nav .nav-link {
+  color: #ecf0f1 !important;
+  padding: 12px 15px;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: var(--accent);
+  color: #fff !important;
+}
+
+
+/* 🌐 القاعدة العامة */
+body {
+  background-color: var(--light);
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--dark);
+}
+
+/* ⭐ النجمة */
+.form-group {  position: relative; }
+.asterisk {
+    font-size: 25px;
+    position: absolute;
+    right: 10px;
+    top: 35px;
+    color: #D20707;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* تنسيق عام للكارد */
+.categories .card {
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* كل عنصر فئة */
+.categories .cat {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 10px 15px;
+    transition: background 0.3s ease;
+}
+
+.categories .cat:hover { background: #f1f1f1; }
+
+/* النصوص الأساسية */
+.categories .cat strong {
+    font-size: 18px;
+    color: #333;
+}
+
+.categories .cat span {
+    font-size: 14px;
+}
+/* Start Categories Page*/
+
+/* End Categories Page*/
+
+
+/* Start Login/Signup Page*/
+/* End Login/Signup Page*/
+.login-page {
+    width: 400px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.login-page h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+.login-page h1 span {
+    cursor: pointer;
+    padding: 0 10px;
+    color: #007bff;
+}
+.login-page h1 .selected {
+    font-weight: bold;
+    color: red;
+}
+form.login , form.signup  {
+    display: none;
+    flex-direction: column;
+}
+form.active { display: flex; }
+.input-container {
+    display: flex;
+    flex-direction: column;
+    position: relative; /* مهم لجعل النجمة تعمل بشكل صحيح */
+    margin-bottom: 20px;
+}
+.input-container input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.input-container .asterisk {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: red;
+}
+input:focus { outline: none; border-color: #007bff; }
+button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+    cursor: pointer;
+}
+button:hover { background: #0056b3; }
+
+/* البطاقات */
+.card {
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* رؤوس البطاقات */
+.card-header {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* محتوى البطاقات */
+.card-body p {
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+}
+/* زر تعديل المعلومات */
+.card-footer {
+    padding: 12px 16px;
+    text-align: center;
+    background-color: #f7f7f7;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    cursor: pointer;
+    font-weight: 500;
+    color: #007bff;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.card-footer:hover {
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 0 0 12px 12px;
+}
+/* بطاقات الإعلانات */
+.ad-card img {
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* سعر الإعلان */
+.price-badge {
+    background-color: #28a745;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* قسم التعليقات */
+.list-group-item {
+    background-color: #f8f9fa;
+    margin-bottom: 0.4rem;
+    border-radius: 5px;
+}
+
+/* تحسين شكل الفورم */
+form {
+    background: #f9f9f9;
+    border-radius: 12px;
+}
+
+/* زر السعر فوق الصورة */
+.price-badge {
+    font-size: 0.9rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* عنوان الفورم */
+h1 {
+    letter-spacing: 1px;
+}
+
+/* تحسين الـ Card */
+.newad.card-img-top {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    object-fit: cover;
+    height: 400px;
+}
+/* تحسين الـ Card في item */
+.card-modern-horizontal {
+    display: flex;
+    border-radius: 5px;
+    overflow: hidden;
+    background: #f8f9fa;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+    max-width: 800px;
+    margin: auto;
+}
+
+.card-modern-horizontal:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card-img-wrapper {
+    position: relative;
+    flex: 1;
+    min-width: 250px;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.card-modern-horizontal:hover .card-img-wrapper img {
+    transform: scale(1.05);
+}
+
+.price-strip {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #ff6b6b;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.6em 1em;
+    border-bottom-left-radius: 15px;
+    font-size: 1.1rem;
+}
+
+.card-info {
+    flex: 2;
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #212529;
+}
+
+.card-info p {
+    margin: 5px 0;
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+.card-info .badge {
+    background-color: #1abc9c;
+    padding: 0.4em 0.8em;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.card-title:hover {
+    color: #0056b3; /* أزرق أغمق عند المرور */
+}
+
+.hover-underline {
+    position: relative;
+    display: inline-block;
+}
+
+.hover-underline::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -3px;
+    left: 0;
+    background-color: #0056b3;
+    transition: width 0.3s ease;
+}
+
+.hover-underline:hover::after {
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Start Footer */
+.footer {
+    margin-top: 200px;
+}
+.footer a:hover {
+    color: #0d6efd; /* Bootstrap primary color */
+    text-decoration: underline;
+}
+/* End Footer */
+
